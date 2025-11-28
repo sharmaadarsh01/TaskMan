@@ -1,0 +1,216 @@
+/* === GLOBAL RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  padding: 30px;
+}
+
+header {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* === TITLE SECTION === */
+header h1 {
+  text-align: center;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+header p {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #777;
+}
+
+/* === TASK FORM === */
+.task-form {
+  margin-bottom: 20px;
+}
+
+#inp {
+  display: flex;
+  gap: 10px;
+}
+
+#inp input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+#inp input:focus {
+  border-color: #4caf50;
+}
+
+#inp button {
+  padding: 12px 18px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+#inp button:hover {
+  background: #3e9142;
+}
+
+/* === DROPDOWNS === */
+#btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+#btns select {
+  width: 48%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* === TASK LIST === */
+ul {
+  list-style: none;
+}
+
+li {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+li div span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2d2d2d;
+}
+
+li small {
+  display: block;
+  font-size: 12px;
+  margin-top: 3px;
+  color: #666;
+}
+
+/* === COMPLETED TASK === */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+}
+
+/* === BUTTONS INSIDE TASK LIST === */
+li button {
+  padding: 7px 12px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+/* Complete / Undo Button */
+li button:first-child {
+  background: #4caf50;
+  color: white;
+}
+li button:first-child:hover {
+  background: #3a8f3c;
+}
+
+/* Delete Button */
+li button:last-child {
+  background: #f44336;
+  color: white;
+}
+li button:last-child:hover {
+  background: #c7372d;
+}
+
+/* === PROGRESS TRACKER === */
+.progress-tracker {
+  margin: 25px 0;
+}
+
+.progress-tracker p {
+  text-align: center;
+  color: #444;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 18px;
+  background: #e2e2e2;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: #4caf50;
+  transition: width 0.4s ease;
+}
+
+/* === CLEAR TASKS BUTTON === */
+.clear-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background: #000;
+}
+
+/* === EMPTY LIST MESSAGE === */
+.empty {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-top: 15px;
+}
+
+
+
+
